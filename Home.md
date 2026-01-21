@@ -1,2 +1,2 @@
 Welcome to the mujeres-digitales wiki!
-[[HU001]]
+[[HU0001]]
